@@ -1,0 +1,281 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f4f0;
+    color: #222;
+    line-height: 1.7;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    display: block;
+    background: linear-gradient(135deg, #006437, #003b22);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 5px solid #d4af37;
+}
+
+.cabecalho h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.cabecalho p {
+    font-size: 18px;
+    color: #e5e5e5;
+}
+
+/* MENU */
+
+.menu {
+    display: block;
+    background-color: #004d2a;
+    text-align: center;
+    padding: 18px 10px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* DISPLAY INLINE NOS LINKS */
+
+.menu a {
+    display: inline;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    margin: 0 8px;
+}
+
+.menu a:hover {
+    color: #d4af37;
+    text-decoration: underline;
+}
+
+/* CONTEÚDO */
+
+main {
+    display: block;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* DESTAQUE */
+
+.destaque {
+    display: block;
+    background: linear-gradient(135deg, #087b43, #004d2a);
+    color: white;
+    padding: 45px 30px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px #0002;
+}
+
+.destaque h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.destaque p {
+    margin-bottom: 15px;
+}
+
+.frase {
+    font-weight: bold;
+    font-style: italic;
+    color: #f4d875;
+    font-size: 20px;
+}
+
+/* BOTÃO */
+
+.botao {
+    display: inline-block;
+    background-color: #d4af37;
+    color: #003b22;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: white;
+    transform: scale(1.05);
+}
+
+/* SEÇÕES */
+
+.secao {
+    display: block;
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border-left: 6px solid #006437;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.secao h2 {
+    color: #006437;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.secao p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* CARTÕES DE TÍTULOS */
+
+.cartao-titulo {
+    display: inline-block;
+    vertical-align: top;
+    background-color: #e8f3eb;
+    border: 1px solid #b8d4c0;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 8px;
+    width: 45%;
+    min-height: 130px;
+    transition: 0.3s;
+}
+
+.cartao-titulo:hover {
+    background-color: #d4eadb;
+    transform: translateY(-4px);
+}
+
+.cartao-titulo h3 {
+    color: #006437;
+    margin-bottom: 8px;
+}
+
+/* JOGADORES */
+
+.jogador {
+    display: block;
+    background-color: #f3f8f4;
+    border-left: 4px solid #d4af37;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+
+.jogador h3 {
+    color: #006437;
+    margin-bottom: 5px;
+}
+
+/* INFORMAÇÕES DO ESTÁDIO */
+
+.informacao {
+    display: block;
+    padding: 12px;
+    margin: 8px 0;
+    background-color: #e8f3eb;
+    border-radius: 5px;
+}
+
+/* DISPLAY INLINE NAS INFORMAÇÕES */
+
+.informacao span {
+    display: inline;
+    margin-right: 10px;
+}
+
+.informacao span:first-child {
+    color: #006437;
+    font-weight: bold;
+}
+
+/* FAIXA DA TORCIDA */
+
+.faixa {
+    display: block;
+    background-color: #006437;
+    color: #f4d875;
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    display: block;
+    background-color: #003b22;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-top: 5px solid #d4af37;
+}
+
+.rodape h2 {
+    font-size: 30px;
+    color: #f4d875;
+}
+
+.rodape a {
+    display: inline;
+    color: #f4d875;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.rodape a:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .cabecalho h1 {
+        font-size: 25px;
+    }
+
+    .menu a {
+        display: inline-block;
+        margin: 5px;
+        padding: 6px;
+    }
+
+    .destaque h2 {
+        font-size: 24px;
+    }
+
+    .secao {
+        padding: 20px;
+    }
+
+    .cartao-titulo {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .faixa {
+        font-size: 21px;
+    }
+}
