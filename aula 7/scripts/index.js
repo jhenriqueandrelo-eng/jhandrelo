@@ -10,3 +10,10 @@ function executar(evento) {
         erroNome.classList.remove("oculto");
     }
 }
+
+function limparErros() {
+    document.querySelectorAll(".erro").forEach((elemento)) => {
+        elemento.classList.remove("erro");
+        elemento.classList.add("Oculto");
+    });
+}
