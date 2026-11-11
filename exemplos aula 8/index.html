@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hunter x Hunter | Mundo dos Hunters</title>
+
+    <link rel="stylesheet" href="./styles/global.css">
+    <script src="./scripts/index.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="logo">
+            <h1>HUNTER <span>X</span> HUNTER</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#personagens">Personagens</a></li>
+                <li><a href="#sobre">Sobre o anime</a></li>
+                <li><a href="#arcos">Arcos</a></li>
+                <li><a href="#cadastro">Cadastro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- INÍCIO -->
+        <section id="inicio" class="banner">
+            <div class="banner-conteudo">
+                <h2>O mundo dos Hunters espera por você!</h2>
+
+                <p>
+                    Uma jornada cheia de desafios, amizades,
+                    batalhas e descobertas começa aqui.
+                </p>
+
+                <a href="#personagens" class="botao">
+                    Conheça os Hunters
+                </a>
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section id="sobre">
+            <h2>Sobre Hunter x Hunter</h2>
+
+            <p>
+                Hunter x Hunter acompanha a história de Gon Freecss,
+                um jovem que deseja se tornar um Hunter para encontrar
+                seu pai, Ging Freecss.
+            </p>
+
+            <p>
+                Durante sua jornada, Gon conhece grandes amigos,
+                enfrenta inimigos poderosos e descobre um mundo
+                repleto de mistérios e aventuras.
+            </p>
+        </section>
+
+        <!-- PERSONAGENS -->
+        <section id="personagens">
+            <h2>Personagens principais</h2>
+
+            <div class="personagens-container">
+
+                <article class="personagem">
+                    <img src="imagens/gon.jpg" alt="Gon Freecss">
+
+                    <h3>Gon Freecss</h3>
+
+                    <p>
+                        Um garoto determinado, alegre e corajoso
+                        que sonha em encontrar seu pai.
+                    </p>
+                </article>
+
+                <article class="personagem">
+                    <img src="imagens/killua.jpg" alt="Killua Zoldyck">
+
+                    <h3>Killua Zoldyck</h3>
+
+                    <p>
+                        Melhor amigo de Gon, possui habilidades
+                        extraordinárias e vem de uma família de assassinos.
+                    </p>
+                </article>
+
+                <article class="personagem">
+                    <img src="imagens/kurapika.jpg" alt="Kurapika">
+
+                    <h3>Kurapika</h3>
+
+                    <p>
+                        Um jovem inteligente que busca vingança
+                        contra aqueles que destruíram seu clã.
+                    </p>
+                </article>
+
+                <article class="personagem">
+                    <img src="imagens/leorio.jpg" alt="Leorio">
+
+                    <h3>Leorio Paradinight</h3>
+
+                    <p>
+                        Um personagem que sonha em se tornar médico
+                        e ajudar pessoas que precisam.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ARCOS -->
+        <section id="arcos">
+            <h2>Principais arcos da história</h2>
+
+            <div class="arcos-container">
+
+                <div class="arco">
+                    <h3>Exame Hunter</h3>
+                    <p>
+                        Gon conhece seus futuros amigos e enfrenta
+                        os desafios para conseguir sua licença Hunter.
+                    </p>
+                </div>
+
+                <div class="arco">
+                    <h3>Família Zoldyck</h3>
+                    <p>
+                        Os amigos partem em uma jornada para
+                        resgatar Killua de sua família.
+                    </p>
+                </div>
+
+                <div class="arco">
+                    <h3>Yorknew City</h3>
+                    <p>
+                        Kurapika enfrenta a Trupe Fantasma
+                        em busca de justiça.
+                    </p>
+                </div>
+
+                <div class="arco">
+                    <h3>Formigas Quimera</h3>
+                    <p>
+                        Uma ameaça perigosa surge e coloca
+                        o mundo diante de grandes desafios.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CURIOSIDADES -->
+        <section id="curiosidades">
+            <h2>Curiosidades</h2>
+
+            <ul>
+                <li>Gon nasceu na Ilha da Baleia.</li>
+                <li>Killua pertence à família Zoldyck.</li>
+                <li>O Nen é uma das principais habilidades do universo.</li>
+                <li>Os Hunters possuem diferentes especializações.</li>
+            </ul>
+        </section>
+
+        <!-- CADASTRO -->
+        <section id="cadastro">
+            <h2>Inscreva-se para o Exame Hunter</h2>
+
+            <p>
+                Preencha seus dados e faça parte do mundo dos Hunters!
+            </p>
+
+            <form id="formulario">
+
+                <label for="nome">Nome completo:</label>
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Digite seu nome"
+                    required
+                >
+
+                <label for="email">E-mail:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Digite seu e-mail"
+                    required
+                >
+
+                <label for="idade">Idade:</label>
+                <input
+                    type="number"
+                    id="idade"
+                    name="idade"
+                    min="1"
+                    placeholder="Digite sua idade"
+                    required
+                >
+
+                <label for="personagem">Personagem favorito:</label>
+                <select id="personagem" name="personagem" required>
+                    <option value="">Selecione um personagem</option>
+                    <option value="Gon">Gon</option>
+                    <option value="Killua">Killua</option>
+                    <option value="Kurapika">Kurapika</option>
+                    <option value="Leorio">Leorio</option>
+                </select>
+
+                <label for="motivo">Por que deseja ser um Hunter?</label>
+                <textarea
+                    id="motivo"
+                    name="motivo"
+                    rows="5"
+                    placeholder="Conte sua motivação..."
+                ></textarea>
+
+                <button type="submit">Enviar inscrição</button>
+
+                <button type="reset">Limpar formulário</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>Hunter x Hunter | Mundo dos Hunters</p>
+        <p>Projeto desenvolvido para fins educacionais.</p>
+    </footer>
+
+</body>
+</html>
